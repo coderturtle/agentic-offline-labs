@@ -1,0 +1,124 @@
+{
+  "generated_at": "2025-10-26",
+  "categories": [
+    {
+      "name": "Team adoption stories (Claude Code)",
+      "items": [
+        {
+          "title": "How our engineering team embraced AI and Claude Code (Treasure Data)",
+          "url": "https://www.treasuredata.com/blog/engineering-team-agentic-ai/"
+        },
+        {
+          "title": "Tackling tech debt with AI: a case study using Claude Code (Faros)",
+          "url": "https://www.faros.ai/blog/claude-code-for-tech-debt"
+        },
+        {
+          "title": "How I use Claude Code (+ best tips) \u2014 day-to-day patterns (Builder.io)",
+          "url": "https://www.builder.io/blog/claude-code"
+        }
+      ]
+    },
+    {
+      "name": "Fast builds & productivity spikes",
+      "items": [
+        {
+          "title": "Claude Code turned a 3-week project into a 2-day task \u2014 but nearly broke it (Hugh Williams)",
+          "url": "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8"
+        },
+        {
+          "title": "Production agent benchmark: Cursor vs Claude Code vs others (Render)",
+          "url": "https://render.com/blog/ai-coding-agents-benchmark"
+        },
+        {
+          "title": "Cursor vs Claude Code \u2014 workflows & trade-offs (Builder.io comparison)",
+          "url": "https://www.builder.io/blog/cursor-vs-claude-code"
+        }
+      ]
+    },
+    {
+      "name": "Design \u2192 code & product loops (MCP/Plugins)",
+      "items": [
+        {
+          "title": "Figma MCP server + Claude Code: setup, workflow, limits (Builder.io)",
+          "url": "https://www.builder.io/blog/claude-code-figma-mcp-server"
+        },
+        {
+          "title": "Guide to the Figma MCP server (official)",
+          "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
+        },
+        {
+          "title": "Using Playwright MCP with Claude Code (Simon Willison TIL)",
+          "url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        }
+      ]
+    },
+    {
+      "name": "Scaled rollouts & enterprise playbooks",
+      "items": [
+        {
+          "title": "Enterprise AI coding assistant adoption: scaling to thousands (Faros telemetry)",
+          "url": "https://www.faros.ai/blog/enterprise-ai-coding-assistant-adoption-scaling-guide"
+        },
+        {
+          "title": "Claude on Amazon Bedrock \u2014 enterprise routing overview",
+          "url": "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock"
+        },
+        {
+          "title": "AWS Bedrock: supported models & regions",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        }
+      ]
+    },
+    {
+      "name": "Governance, reliability & pitfalls",
+      "items": [
+        {
+          "title": "Claude Code sandboxing & isolation (internals)",
+          "url": "https://www.anthropic.com/engineering/claude-code-sandboxing"
+        },
+        {
+          "title": "MCP vulnerability case study: SQL injection in PostgreSQL MCP server (Datadog Security Labs)",
+          "url": "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/"
+        },
+        {
+          "title": "The productivity paradox of AI coding assistants",
+          "url": "https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants"
+        }
+      ]
+    },
+    {
+      "name": "Individual developers \u2014 field notes & patterns",
+      "items": [
+        {
+          "title": "Using Claude Code with Playwright MCP \u2014 my workflow (Simon Willison)",
+          "url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        },
+        {
+          "title": "Power\u2011user tricks for Claude Code (dev.to guide)",
+          "url": "https://dev.to/holasoymalva/the-ultimate-claude-code-guide-every-hidden-trick-hack-and-power-feature-you-need-to-know-2l45"
+        },
+        {
+          "title": "My daily loop with Claude Code \u2014 prompts, hooks, subagents (Builder.io/Steve Sewell)",
+          "url": "https://www.builder.io/blog/claude-code"
+        }
+      ]
+    },
+    {
+      "name": "Architect perspectives \u2014 patterns & org impact",
+      "items": [
+        {
+          "title": "Architecting agentic SDLCs: subagents, hooks, MCP \u2014 a practical playbook",
+          "url": "https://medium.com/@richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5"
+        },
+        {
+          "title": "What are coding benchmarks measuring? Interpreting results for architecture decisions (Nilenso)",
+          "url": "https://blog.nilenso.com/blog/2025/09/25/swe-benchmarks/"
+        },
+        {
+          "title": "How Claude Code is built \u2014 implications for teams (Pragmatic Engineer)",
+          "url": "https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built"
+        }
+      ]
+    }
+  ]
+}

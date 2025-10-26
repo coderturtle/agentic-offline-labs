@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log*
+dist/
+# Python
+__pycache__/
+*.py[cod]
+# OS
+.DS_Store
+Thumbs.db
+# AI temp
+.claude/session*
+.claude/cache/

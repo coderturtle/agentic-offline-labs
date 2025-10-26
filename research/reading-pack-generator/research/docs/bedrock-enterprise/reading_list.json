@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-10-26",
+  "categories": [
+    {
+      "name": "Official \u2014 Anthropic on Bedrock",
+      "items": [
+        {
+          "title": "Claude on Amazon Bedrock (Anthropic docs)",
+          "url": "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock"
+        }
+      ]
+    },
+    {
+      "name": "AWS Docs",
+      "items": [
+        {
+          "title": "Supported foundation models (IDs/Regions)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        },
+        {
+          "title": "Claude model parameters",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html"
+        },
+        {
+          "title": "Converse API example",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html"
+        },
+        {
+          "title": "Streaming example (InvokeModelWithResponseStream)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_InvokeModelWithResponseStream_AnthropicClaude_section.html"
+        },
+        {
+          "title": "Model lifecycle (Active/Legacy/EOL)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html"
+        }
+      ]
+    },
+    {
+      "name": "Practitioner Guides",
+      "items": [
+        {
+          "title": "Inference profiles & troubleshooting",
+          "url": "https://aws.plainenglish.io/configuring-claude-code-extension-with-aws-bedrock-and-how-you-can-avoid-my-mistakes-090dbed5215b"
+        },
+        {
+          "title": "Quick setup (AWS Builder blog)",
+          "url": "https://builder.aws.com/content/2tXkZKrZzlrlu0KfH8gST5Dkppq/claude-code-on-amazon-bedrock-quick-setup-guide"
+        }
+      ]
+    }
+  ]
+}

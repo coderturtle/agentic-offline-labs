@@ -1,0 +1,420 @@
+{
+  "generated_at": "2025-10-26T20:25:27.865807Z",
+  "gen_root": "/Users/derm/Documents/github/agentic-offline-labs/research/reading-pack-generator",
+  "packs": {
+    "claude-code": {
+      "errors": [],
+      "files": {
+        "reading_list.json": true,
+        "INDEX.md": true,
+        "THEME_MAP.md": true
+      },
+      "url_results": {
+        "https://docs.claude.com/en/docs/claude-code/setup": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/setup"
+        },
+        "https://docs.claude.com/en/docs/claude-code/sub-agents": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/sub-agents"
+        },
+        "https://docs.claude.com/en/docs/claude-code/headless": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/headless"
+        },
+        "https://www.eesel.ai/blog/hooks-in-claude-code": {
+          "status": 200,
+          "final_url": "https://www.eesel.ai/blog/hooks-in-claude-code"
+        },
+        "https://code.visualstudio.com/docs/copilot/customization/mcp-servers": {
+          "status": 200,
+          "final_url": "https://code.visualstudio.com/docs/copilot/customization/mcp-servers"
+        },
+        "https://docs.anthropic.com/en/docs/claude-code/settings": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/settings"
+        },
+        "https://docs.anthropic.com/en/docs/claude-code/hooks-guide": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/hooks-guide"
+        },
+        "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code": {
+          "status": 200,
+          "final_url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        },
+        "https://render.com/blog/ai-coding-agents-benchmark": {
+          "status": 200,
+          "final_url": "https://render.com/blog/ai-coding-agents-benchmark"
+        },
+        "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/overview"
+        },
+        "https://www.anthropic.com/news/skills": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/news/skills"
+        },
+        "https://docs.claude.com/en/docs/claude-code/plugins": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/plugins"
+        },
+        "https://www.anthropic.com/engineering/claude-code-best-practices": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+        },
+        "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server": {
+          "status": 200,
+          "final_url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
+        },
+        "https://www.builder.io/blog/claude-code": {
+          "status": 200,
+          "final_url": "https://www.builder.io/blog/claude-code"
+        },
+        "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-launches-claude-code-web-app-expanding-access-to-ai-powered-coding-agents/articleshow/124720853.cms": {
+          "status": 200,
+          "final_url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-launches-claude-code-web-app-expanding-access-to-ai-powered-coding-agents/articleshow/124720853.cms"
+        },
+        "https://github.com/disler/claude-code-hooks-mastery": {
+          "status": 200,
+          "final_url": "https://github.com/disler/claude-code-hooks-mastery"
+        },
+        "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/api/claude-on-amazon-bedrock"
+        },
+        "https://www.figma.com/blog/introducing-figma-mcp-server/": {
+          "status": 200,
+          "final_url": "https://www.figma.com/blog/introducing-figma-mcp-server/"
+        },
+        "https://github.com/punkpeye/awesome-mcp-servers": {
+          "status": 200,
+          "final_url": "https://github.com/punkpeye/awesome-mcp-servers"
+        },
+        "https://www.anthropic.com/news/claude-code-plugins": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/news/claude-code-plugins"
+        },
+        "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/": {
+          "status": 200,
+          "final_url": "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/"
+        },
+        "https://github.com/microsoft/playwright-mcp": {
+          "status": 200,
+          "final_url": "https://github.com/microsoft/playwright-mcp"
+        },
+        "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc": {
+          "status": 200,
+          "final_url": "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc"
+        },
+        "https://www.anthropic.com/news/claude-code-on-the-web": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/news/claude-code-on-the-web"
+        },
+        "https://medium.com/%40richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5": {
+          "status": 200,
+          "final_url": "https://medium.com/%40richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5"
+        },
+        "https://github.com/modelcontextprotocol/servers": {
+          "status": 200,
+          "final_url": "https://github.com/modelcontextprotocol/servers"
+        },
+        "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8": {
+          "status": 200,
+          "final_url": "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html"
+        },
+        "https://www.treasuredata.com/blog/engineering-team-agentic-ai/": {
+          "status": 200,
+          "final_url": "https://www.treasuredata.com/blog/engineering-team-agentic-ai/"
+        },
+        "https://creatoreconomy.so/p/full-tutorial-build-an-app-with-multiple": {
+          "status": 200,
+          "final_url": "https://creatoreconomy.so/p/full-tutorial-build-an-app-with-multiple"
+        },
+        "https://github.com/crystaldba/postgres-mcp": {
+          "status": 200,
+          "final_url": "https://github.com/crystaldba/postgres-mcp"
+        },
+        "https://github.com/github/github-mcp-server": {
+          "status": 200,
+          "final_url": "https://github.com/github/github-mcp-server"
+        },
+        "https://github.com/GiladShoham/awesome-claude-plugins": {
+          "status": 200,
+          "final_url": "https://github.com/GiladShoham/awesome-claude-plugins"
+        },
+        "https://github.com/korotovsky/slack-mcp-server": {
+          "status": 200,
+          "final_url": "https://github.com/korotovsky/slack-mcp-server"
+        },
+        "https://www.anthropic.com/engineering/claude-code-sandboxing": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/engineering/claude-code-sandboxing"
+        },
+        "https://www.faros.ai/blog/claude-code-for-tech-debt": {
+          "status": 200,
+          "final_url": "https://www.faros.ai/blog/claude-code-for-tech-debt"
+        },
+        "https://shipyard.build/blog/claude-code-cheat-sheet/": {
+          "status": 200,
+          "final_url": "https://shipyard.build/blog/claude-code-cheat-sheet/"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        },
+        "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5": {
+          "status": 200,
+          "final_url": "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html"
+        }
+      },
+      "url_engine": "httpx",
+      "url_ok": 41,
+      "url_fail": 0,
+      "url_total": 41
+    },
+    "real-world-use-cases": {
+      "errors": [],
+      "files": {
+        "reading_list.json": true,
+        "INDEX.md": true,
+        "THEME_MAP.md": true
+      },
+      "url_results": {
+        "https://www.builder.io/blog/cursor-vs-claude-code": {
+          "status": 200,
+          "final_url": "https://www.builder.io/blog/cursor-vs-claude-code"
+        },
+        "https://www.builder.io/blog/claude-code": {
+          "status": 200,
+          "final_url": "https://www.builder.io/blog/claude-code"
+        },
+        "https://www.builder.io/blog/claude-code-figma-mcp-server": {
+          "status": 200,
+          "final_url": "https://www.builder.io/blog/claude-code-figma-mcp-server"
+        },
+        "https://dev.to/holasoymalva/the-ultimate-claude-code-guide-every-hidden-trick-hack-and-power-feature-you-need-to-know-2l45": {
+          "status": 200,
+          "final_url": "https://dev.to/holasoymalva/the-ultimate-claude-code-guide-every-hidden-trick-hack-and-power-feature-you-need-to-know-2l45"
+        },
+        "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/": {
+          "status": 200,
+          "final_url": "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/"
+        },
+        "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8": {
+          "status": 200,
+          "final_url": "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8"
+        },
+        "https://www.treasuredata.com/blog/engineering-team-agentic-ai/": {
+          "status": 200,
+          "final_url": "https://www.treasuredata.com/blog/engineering-team-agentic-ai/"
+        },
+        "https://blog.nilenso.com/blog/2025/09/25/swe-benchmarks/": {
+          "status": 200,
+          "final_url": "https://blog.nilenso.com/blog/2025/09/25/swe-benchmarks/"
+        },
+        "https://www.faros.ai/blog/enterprise-ai-coding-assistant-adoption-scaling-guide": {
+          "status": 200,
+          "final_url": "https://www.faros.ai/blog/enterprise-ai-coding-assistant-adoption-scaling-guide"
+        },
+        "https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants": {
+          "status": 200,
+          "final_url": "https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants"
+        },
+        "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server": {
+          "status": 200,
+          "final_url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
+        },
+        "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/api/claude-on-amazon-bedrock"
+        },
+        "https://www.faros.ai/blog/claude-code-for-tech-debt": {
+          "status": 200,
+          "final_url": "https://www.faros.ai/blog/claude-code-for-tech-debt"
+        },
+        "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code": {
+          "status": 200,
+          "final_url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        },
+        "https://www.anthropic.com/engineering/claude-code-sandboxing": {
+          "status": 200,
+          "final_url": "https://www.anthropic.com/engineering/claude-code-sandboxing"
+        },
+        "https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built": {
+          "status": 200,
+          "final_url": "https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built"
+        },
+        "https://render.com/blog/ai-coding-agents-benchmark": {
+          "status": 200,
+          "final_url": "https://render.com/blog/ai-coding-agents-benchmark"
+        },
+        "https://medium.com/@richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5": {
+          "status": 200,
+          "final_url": "https://medium.com/@richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5"
+        }
+      },
+      "url_engine": "httpx",
+      "url_ok": 19,
+      "url_fail": 0,
+      "url_total": 19
+    },
+    "bedrock-enterprise": {
+      "errors": [],
+      "files": {
+        "reading_list.json": true,
+        "INDEX.md": true,
+        "THEME_MAP.md": true
+      },
+      "url_results": {
+        "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/api/claude-on-amazon-bedrock"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html"
+        },
+        "https://builder.aws.com/content/2tXkZKrZzlrlu0KfH8gST5Dkppq/claude-code-on-amazon-bedrock-quick-setup-guide": {
+          "status": 200,
+          "final_url": "https://builder.aws.com/content/2tXkZKrZzlrlu0KfH8gST5Dkppq/claude-code-on-amazon-bedrock-quick-setup-guide"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_InvokeModelWithResponseStream_AnthropicClaude_section.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_InvokeModelWithResponseStream_AnthropicClaude_section.html"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html"
+        },
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html": {
+          "status": 200,
+          "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html"
+        },
+        "https://aws.plainenglish.io/configuring-claude-code-extension-with-aws-bedrock-and-how-you-can-avoid-my-mistakes-090dbed5215b": {
+          "status": 200,
+          "final_url": "https://aws.plainenglish.io/configuring-claude-code-extension-with-aws-bedrock-and-how-you-can-avoid-my-mistakes-090dbed5215b"
+        }
+      },
+      "url_engine": "httpx",
+      "url_ok": 8,
+      "url_fail": 0,
+      "url_total": 8
+    },
+    "mcp-servers": {
+      "errors": [],
+      "files": {
+        "reading_list.json": true,
+        "INDEX.md": true,
+        "THEME_MAP.md": true
+      },
+      "url_results": {
+        "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/": {
+          "status": 200,
+          "final_url": "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/"
+        },
+        "https://github.com/modelcontextprotocol/servers": {
+          "status": 200,
+          "final_url": "https://github.com/modelcontextprotocol/servers"
+        },
+        "https://github.com/microsoft/playwright-mcp": {
+          "status": 200,
+          "final_url": "https://github.com/microsoft/playwright-mcp"
+        },
+        "https://github.com/korotovsky/slack-mcp-server": {
+          "status": 200,
+          "final_url": "https://github.com/korotovsky/slack-mcp-server"
+        },
+        "https://github.com/github/github-mcp-server": {
+          "status": 200,
+          "final_url": "https://github.com/github/github-mcp-server"
+        },
+        "https://github.com/punkpeye/awesome-mcp-servers": {
+          "status": 200,
+          "final_url": "https://github.com/punkpeye/awesome-mcp-servers"
+        },
+        "https://github.com/crystaldba/postgres-mcp": {
+          "status": 200,
+          "final_url": "https://github.com/crystaldba/postgres-mcp"
+        },
+        "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server": {
+          "status": 200,
+          "final_url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
+        },
+        "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code": {
+          "status": 200,
+          "final_url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        },
+        "https://www.figma.com/blog/introducing-figma-mcp-server/": {
+          "status": 200,
+          "final_url": "https://www.figma.com/blog/introducing-figma-mcp-server/"
+        }
+      },
+      "url_engine": "httpx",
+      "url_ok": 10,
+      "url_fail": 0,
+      "url_total": 10
+    },
+    "claude-code-hooks": {
+      "errors": [],
+      "files": {
+        "reading_list.json": true,
+        "INDEX.md": true,
+        "THEME_MAP.md": true
+      },
+      "url_results": {
+        "https://github.com/disler/claude-code-hooks-mastery": {
+          "status": 200,
+          "final_url": "https://github.com/disler/claude-code-hooks-mastery"
+        },
+        "https://www.eesel.ai/blog/hooks-in-claude-code": {
+          "status": 200,
+          "final_url": "https://www.eesel.ai/blog/hooks-in-claude-code"
+        },
+        "https://docs.anthropic.com/en/docs/claude-code/settings": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/settings"
+        },
+        "https://docs.anthropic.com/en/docs/claude-code/hooks-guide": {
+          "status": 200,
+          "final_url": "https://docs.claude.com/en/docs/claude-code/hooks-guide"
+        },
+        "https://render.com/blog/ai-coding-agents-benchmark": {
+          "status": 200,
+          "final_url": "https://render.com/blog/ai-coding-agents-benchmark"
+        },
+        "https://gist.github.com/anonymous/00000000000000000000000000000000": {
+          "status": 404,
+          "final_url": "https://gist.github.com/anonymous/00000000000000000000000000000000"
+        },
+        "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc": {
+          "status": 200,
+          "final_url": "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc"
+        },
+        "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5": {
+          "status": 200,
+          "final_url": "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5"
+        }
+      },
+      "url_engine": "httpx",
+      "url_ok": 7,
+      "url_fail": 1,
+      "url_total": 8
+    }
+  }
+}

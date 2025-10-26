@@ -1,0 +1,15 @@
+{
+  "primary": [
+    "research",
+    "development",
+    "tools",
+    "examples",
+    "components"
+  ],
+  "defaults": {
+    "open": [
+      "research/resources",
+      "development/labs"
+    ]
+  }
+}

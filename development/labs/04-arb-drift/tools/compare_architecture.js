@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+const discoveredPath = process.argv[2] || './discovered.json';
+const baselinePath = process.argv[3] || '../baseline/architecture.json';
+const reportMd = process.argv[4] || './drift-report.md';
+const d = JSON.parse(fs.readFileSync(discoveredPath,'utf-8'));
+const b = JSON.parse(fs.readFileSync(baselinePath,'utf-8'));
+const key = e => `${e.method}:${e.path}`;
+const bs = new Set(b.endpoints.map(key)); const ds = new Set(d.endpoints.map(key));
+const missing = [...bs].filter(k=>!ds.has(k)); const extra = [...ds].filter(k=>!bs.has(k));
+let out = [];
+out.push('# Architecture Drift Report'); out.push(''); out.push('## Summary');
+out.push(`- Missing: ${missing.length}`); out.push(`- New: ${extra.length}`); out.push('');
+out.push('### Missing'); missing.forEach(k=>out.push(`- ${k}`));
+out.push(''); out.push('### New'); extra.forEach(k=>out.push(`- ${k}`));
+fs.writeFileSync(reportMd, out.join('\n'), 'utf-8'); console.log(reportMd);

@@ -1,0 +1,57 @@
+{
+  "generated_at": "2025-10-26",
+  "categories": [
+    {
+      "name": "Hooks \u2014 Official & Core",
+      "items": [
+        {
+          "title": "Hooks guide (official)",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide"
+        },
+        {
+          "title": "Settings: hooks, formatting, notifications",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/settings"
+        }
+      ]
+    },
+    {
+      "name": "Hooks \u2014 Practitioner Guides",
+      "items": [
+        {
+          "title": "Complete hooks guide (eesel)",
+          "url": "https://www.eesel.ai/blog/hooks-in-claude-code"
+        },
+        {
+          "title": "Command hooks to keep agents on track",
+          "url": "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc"
+        },
+        {
+          "title": "Hooks mastery repo (single-file scripts)",
+          "url": "https://github.com/disler/claude-code-hooks-mastery"
+        }
+      ]
+    },
+    {
+      "name": "Eval Harnesses & Benchmarks",
+      "items": [
+        {
+          "title": "Eval-driven development for AI agents",
+          "url": "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5"
+        },
+        {
+          "title": "Agent benchmarking in the wild (render.com)",
+          "url": "https://render.com/blog/ai-coding-agents-benchmark"
+        }
+      ]
+    },
+    {
+      "name": "Templates & CI wiring",
+      "items": [
+        {
+          "title": "Minimal eval harness template (gist)",
+          "url": "https://gist.github.com/anonymous/00000000000000000000000000000000"
+        }
+      ]
+    }
+  ]
+}

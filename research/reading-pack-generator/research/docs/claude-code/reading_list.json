@@ -1,0 +1,232 @@
+{
+  "generated_at": "2025-10-26",
+  "categories": [
+    {
+      "name": "Foundations (Official)",
+      "items": [
+        {
+          "title": "Claude Code overview",
+          "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview"
+        },
+        {
+          "title": "Set up Claude Code",
+          "url": "https://docs.claude.com/en/docs/claude-code/setup"
+        },
+        {
+          "title": "Settings (user vs project)",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/settings"
+        }
+      ]
+    },
+    {
+      "name": "Daily Workflow & Tactics",
+      "items": [
+        {
+          "title": "Best practices for agentic coding (Anthropic Eng.)",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+        },
+        {
+          "title": "Headless mode (automation/CI)",
+          "url": "https://docs.claude.com/en/docs/claude-code/headless"
+        },
+        {
+          "title": "IDE integrations & MCP hub",
+          "url": "https://code.visualstudio.com/docs/copilot/customization/mcp-servers"
+        }
+      ]
+    },
+    {
+      "name": "Subagents & Skills",
+      "items": [
+        {
+          "title": "Subagents (Claude Code)",
+          "url": "https://docs.claude.com/en/docs/claude-code/sub-agents"
+        },
+        {
+          "title": "Agent Skills announcement (what & why)",
+          "url": "https://www.anthropic.com/news/skills"
+        },
+        {
+          "title": "Subagents in practice: documentation pipeline",
+          "url": "https://medium.com/%40richardhightower/claude-code-sub-agents-build-a-documentation-pipeline-in-minutes-not-weeks-c0f8f943d1d5"
+        }
+      ]
+    },
+    {
+      "name": "Hooks & Real Harnesses",
+      "items": [
+        {
+          "title": "Hooks guide (official)",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide"
+        },
+        {
+          "title": "Hooks: code formatting, notifications, file protection (settings)",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/settings"
+        },
+        {
+          "title": "Complete hooks guide (practitioner)",
+          "url": "https://www.eesel.ai/blog/hooks-in-claude-code"
+        },
+        {
+          "title": "Hooks mastery repo (UV single-file scripts)",
+          "url": "https://github.com/disler/claude-code-hooks-mastery"
+        },
+        {
+          "title": "Command hooks to keep agents on track",
+          "url": "https://medium.com/%40peterphonix/using-command-hooks-to-keep-your-ai-agent-on-track-740a097c8cbc"
+        },
+        {
+          "title": "Eval-driven development for AI agents",
+          "url": "https://medium.com/%40bijit211987/eval-driven-development-for-ai-agents-b19d458030b5"
+        },
+        {
+          "title": "Agent benchmarking in the wild (render.com)",
+          "url": "https://render.com/blog/ai-coding-agents-benchmark"
+        }
+      ]
+    },
+    {
+      "name": "MCP Tool Servers \u2014 Practical Picks",
+      "items": [
+        {
+          "title": "MCP servers (official reference & community)",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        },
+        {
+          "title": "Awesome MCP servers (curated)",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers"
+        },
+        {
+          "title": "GitHub MCP server (official)",
+          "url": "https://github.com/github/github-mcp-server"
+        },
+        {
+          "title": "Playwright MCP (Microsoft)",
+          "url": "https://github.com/microsoft/playwright-mcp"
+        },
+        {
+          "title": "Using Playwright MCP with Claude Code (Simon Willison)",
+          "url": "https://til.simonwillison.net/claude-code/playwright-mcp-claude-code"
+        },
+        {
+          "title": "Figma MCP server guide",
+          "url": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
+        },
+        {
+          "title": "Figma MCP announcement (blog)",
+          "url": "https://www.figma.com/blog/introducing-figma-mcp-server/"
+        },
+        {
+          "title": "Postgres MCP (example)",
+          "url": "https://github.com/crystaldba/postgres-mcp"
+        },
+        {
+          "title": "Slack MCP server (community)",
+          "url": "https://github.com/korotovsky/slack-mcp-server"
+        }
+      ]
+    },
+    {
+      "name": "Plugins (Claude Code)",
+      "items": [
+        {
+          "title": "Customize Claude Code with plugins (announcement)",
+          "url": "https://www.anthropic.com/news/claude-code-plugins"
+        },
+        {
+          "title": "Plugins (official docs)",
+          "url": "https://docs.claude.com/en/docs/claude-code/plugins"
+        },
+        {
+          "title": "Awesome Claude Plugins (community marketplace)",
+          "url": "https://github.com/GiladShoham/awesome-claude-plugins"
+        }
+      ]
+    },
+    {
+      "name": "Web/Desktop Surfaces",
+      "items": [
+        {
+          "title": "Claude Code on the web (official)",
+          "url": "https://www.anthropic.com/news/claude-code-on-the-web"
+        },
+        {
+          "title": "Coverage: Claude Code web app (Times of India)",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-launches-claude-code-web-app-expanding-access-to-ai-powered-coding-agents/articleshow/124720853.cms"
+        }
+      ]
+    },
+    {
+      "name": "Startup-Focused",
+      "items": [
+        {
+          "title": "How I use Claude Code (+ best tips)",
+          "url": "https://www.builder.io/blog/claude-code"
+        },
+        {
+          "title": "Cheat-sheet: config, commands, prompts",
+          "url": "https://shipyard.build/blog/claude-code-cheat-sheet/"
+        },
+        {
+          "title": "Build with multiple agents (tutorial)",
+          "url": "https://creatoreconomy.so/p/full-tutorial-build-an-app-with-multiple"
+        }
+      ]
+    },
+    {
+      "name": "Enterprise \u2014 Amazon Bedrock",
+      "items": [
+        {
+          "title": "Claude on Amazon Bedrock (Anthropic docs)",
+          "url": "https://docs.anthropic.com/en/api/claude-on-amazon-bedrock"
+        },
+        {
+          "title": "AWS: Supported foundation models (IDs/Regions)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
+        },
+        {
+          "title": "AWS: Claude model parameters",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-claude.html"
+        },
+        {
+          "title": "AWS: Converse API example",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-runtime_example_bedrock-runtime_Converse_AnthropicClaude_section.html"
+        }
+      ]
+    },
+    {
+      "name": "Security/Governance",
+      "items": [
+        {
+          "title": "Claude Code sandboxing & isolation (internals)",
+          "url": "https://www.anthropic.com/engineering/claude-code-sandboxing"
+        },
+        {
+          "title": "MCP vulnerability case study (Datadog Security Labs)",
+          "url": "https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/"
+        }
+      ]
+    },
+    {
+      "name": "Case Studies & Experience Reports",
+      "items": [
+        {
+          "title": "Builder.io: tips & daily flow",
+          "url": "https://www.builder.io/blog/claude-code"
+        },
+        {
+          "title": "Tech debt sweeps with Claude Code",
+          "url": "https://www.faros.ai/blog/claude-code-for-tech-debt"
+        },
+        {
+          "title": "Two-day build review (Business Insider)",
+          "url": "https://www.businessinsider.com/tech-memo-claude-code-assistant-anthropic-aws-review-2025-8"
+        },
+        {
+          "title": "Team adoption (Treasure Data)",
+          "url": "https://www.treasuredata.com/blog/engineering-team-agentic-ai/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "service": "node-service",
+  "version": "1.0",
+  "endpoints": [
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/add",
+      "method": "GET"
+    },
+    {
+      "path": "/title-case",
+      "method": "GET"
+    }
+  ],
+  "constraints": {
+    "rejectNonFiniteOnAdd": true
+  }
+}
